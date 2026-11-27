@@ -5,7 +5,7 @@ const PropertyIcons = ({ currentProperty }) => {
     const [hovered, setHovered] = useState("");
 
     return (
-        <div className="flex flex-wrap justify-between gap-4 sm:gap-8 mb-2 ml-2 sm:ml-5 mr-2 sm:mr-5 h-16">
+        <div className="flex flex-wrap justify-around gap-2 sm:gap-4 md:gap-8 mb-4 px-2 min-h-[60px]">
             {/* Bedrooms */}
             <div
                 className="relative flex flex-col items-center"
@@ -18,7 +18,7 @@ const PropertyIcons = ({ currentProperty }) => {
                     </div>
                 )}
 
-                <div className="w-8 h-8 bg-gray-100 rounded flex items-center justify-center mb-2">
+                <div className="w-10 h-10 sm:w-8 sm:h-8 bg-gray-100 rounded flex items-center justify-center mb-2">
                     <svg
                         className="w-5 h-5 text-gray-600 hover:text-blue-500 transition-colors duration-200"
                         fill="currentColor"
@@ -42,7 +42,7 @@ const PropertyIcons = ({ currentProperty }) => {
                     </div>
                 )}
 
-                <div className="w-8 h-8 bg-gray-100 rounded flex items-center justify-center mb-2">
+                <div className="w-10 h-10 sm:w-8 sm:h-8 bg-gray-100 rounded flex items-center justify-center mb-2">
                     <svg
                         xmlns="http://www.w3.org/2000/svg"
                         className="w-5 h-5 text-gray-600 hover:text-blue-500 transition-colors duration-200"
@@ -75,7 +75,7 @@ const PropertyIcons = ({ currentProperty }) => {
                     </div>
                 )}
 
-                <div className="w-8 h-8 bg-gray-100 rounded flex items-center justify-center mb-2">
+                <div className="w-10 h-10 sm:w-8 sm:h-8 bg-gray-100 rounded flex items-center justify-center mb-2">
                     <svg
                         className="w-5 h-5 text-gray-600 hover:text-blue-500 transition-colors duration-200"
                         fill="currentColor"
@@ -157,7 +157,7 @@ const HeroCarousel = () => {
             {/* Slider Arrows */}
             <button
                 onClick={prevSlide}
-                className="absolute left-0 top-1/2 transform -translate-y-1/2 z-10 w-8 h-16 sm:h-20 bg-cyan-500 hover:bg-blue-600 text-white flex items-center justify-center transition-colors shadow-lg border-2 border-transparent rounded-r-lg"
+                className="absolute left-0 top-1/2 transform -translate-y-1/2 z-10 w-12 h-12 sm:w-10 sm:h-20 bg-cyan-500 hover:bg-blue-600 text-white flex items-center justify-center transition-colors shadow-lg border-2 border-transparent rounded-r-lg"
             >
                 <svg className="w-5 sm:w-6 h-5 sm:h-6" fill="white" viewBox="0 0 24 24">
                     <polygon points="16,6 8,12 16,18" />
@@ -166,7 +166,7 @@ const HeroCarousel = () => {
 
             <button
                 onClick={nextSlide}
-                className="absolute right-0 top-1/2 transform -translate-y-1/2 z-10 w-8 h-16 sm:h-20 bg-cyan-500 hover:bg-blue-600 text-white flex items-center justify-center transition-colors shadow-lg border-transparent rounded-l-lg"
+                className="absolute right-0 top-1/2 transform -translate-y-1/2 z-10 w-12 h-12 sm:w-10 sm:h-20 bg-cyan-500 hover:bg-blue-600 text-white flex items-center justify-center transition-colors shadow-lg border-transparent rounded-l-lg"
             >
                 <svg className="w-5 sm:w-6 h-5 sm:h-6" fill="white" viewBox="0 0 24 24">
                     <polygon points="8,6 16,12 8,18" />
@@ -174,8 +174,8 @@ const HeroCarousel = () => {
             </button>
 
             {/* Property Card */}
-            <div className="absolute top-1/2 left-1/2 lg:left-[70%] transform -translate-x-1/2 -translate-y-1/2 lg:-translate-y-1/2 z-20 w-full max-w-sm sm:max-w-md lg:max-w-lg mx-4">
-                <div className="bg-white rounded-lg shadow-2xl p-6 sm:p-8 relative">
+            <div className="absolute bottom-4 md:top-1/2 left-1/2 lg:left-[70%] transform -translate-x-1/2 md:-translate-y-1/2 z-20 w-[calc(100%-2rem)] max-w-sm sm:max-w-md lg:max-w-lg px-4">
+                <div className="bg-white rounded-lg shadow-2xl p-4 sm:p-6 lg:p-8 relative">
                     {/* Status Badge */}
                     <div className="absolute -top-3 -right-3">
                         <div className="w-16 h-16 rounded-full border-4 border-gray-300 bg-white flex items-center justify-center">
@@ -210,21 +210,21 @@ const HeroCarousel = () => {
                     </div>
 
                     {/* Title */}
-                    <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4">
+                    <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-3">
                         {currentProperty.title}
                     </h2>
 
                     {/* Description */}
-                    <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
+                    <p className="text-gray-600 text-sm sm:text-base leading-relaxed mb-4">
                         {currentProperty.description}
                     </p>
 
                     {/* Price and Button */}
-                    <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                    <div className="flex flex-col items-start gap-3">
                         <div className="text-2xl sm:text-3xl font-bold text-blue-600">
                             {currentProperty.price}
                         </div>
-                        <button className="bg-cyan-500 hover:bg-cyan-600 text-white px-6 py-2 rounded font-medium transition-colors">
+                        <button className="bg-cyan-500 hover:bg-cyan-600 text-white px-6 py-2 rounded font-medium transition-colors min-h-[44px] w-full sm:w-auto text-center justify-center">
                             Know More
                         </button>
                     </div>

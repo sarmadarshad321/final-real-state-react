@@ -35,12 +35,12 @@ export default function PropertySearchFilters() {
 
   return (
     <div className="w-full bg-gray-50 py-8">
-      <div className="border border-gray-200 rounded-lg p-4 sm:p-6 max-w-5xl mx-auto mt-6">
+      <div className="border border-gray-200 rounded-lg p-3 sm:p-4 md:p-6 max-w-5xl mx-auto mt-6">
         {/* Top Row - Main Filters */}
-        <div className="flex flex-col lg:flex-row gap-4 mb-6">
+        <div className="flex flex-col gap-3 sm:gap-4 mb-4 sm:mb-6">
           {/* All Main Locations */}
           <div className="relative flex-1">
-            <select className="w-full px-4 py-3 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+            <select className="w-full px-3 py-3 sm:px-4 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-base min-h-[44px]">
               <option>All Main Locations</option>
               <option>- Miami</option>
               <option>- Doral</option>
@@ -51,7 +51,7 @@ export default function PropertySearchFilters() {
 
           {/* All Status */}
           <div className="relative flex-1">
-            <select className="w-full px-4 py-3 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+            <select className="w-full px-3 py-3 sm:px-4 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-base min-h-[44px]">
               <option>All Status</option>
               <option>For Rent</option>
               <option>For Sale</option>
@@ -61,7 +61,7 @@ export default function PropertySearchFilters() {
 
           {/* All Types */}
           <div className="relative flex-1">
-            <select className="w-full px-4 py-3 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+            <select className="w-full px-3 py-3 sm:px-4 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-base min-h-[44px]">
               <option>All Types</option>
               <option>Commercial</option><option>- Offine</option><option>-Shop</option><option>Residential</option><option>- Appartment</option><option>- Appartment Building</option><option>- Condominium</option><option>- Single Family</option><option>- Villa</option>
             </select>
@@ -69,15 +69,15 @@ export default function PropertySearchFilters() {
           </div>
 
           {/* Search Button */}
-          <button className="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-md flex items-center justify-center gap-2 font-medium transition-colors w-full lg:w-auto">
+          <button className="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-md flex items-center justify-center gap-2 font-medium transition-colors w-full min-h-[44px] text-base">
             <Search className="w-5 h-5" />
             Search
           </button>
         </div>
 
-        <div className="flex flex-col lg:flex-row items-start gap-6 mb-6">
+        <div className="flex flex-col gap-4 sm:gap-6 mb-4 sm:mb-6">
           {/* Price Range Section */}
-          <div className="w-full lg:w-1/2">
+          <div className="w-full">
             <div className="flex items-center justify-between mb-4">
               <span className="text-gray-700 font-medium">
                 From {formatPrice(priceRange.min)} To {formatPrice(priceRange.max)}
@@ -121,26 +121,26 @@ export default function PropertySearchFilters() {
           </div>
 
           {/* Additional Filters */}
-          <div className="flex flex-col sm:flex-row gap-4 flex-1 w-full">
+          <div className="flex flex-col gap-3 sm:gap-4 w-full">
             {/* All Beds */}
-            <div className="relative w-full sm:w-40">
-              <select className="w-full px-4 py-3 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+            <div className="relative w-full">
+              <select className="w-full px-3 py-3 sm:px-4 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-base min-h-[44px]">
                 <option>All Beds</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
               </select>
               <ChevronDown className="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400 pointer-events-none" />
             </div>
 
             {/* All Baths */}
-            <div className="relative w-full sm:w-40">
-              <select className="w-full px-4 py-3 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+            <div className="relative w-full">
+              <select className="w-full px-3 py-3 sm:px-4 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-base min-h-[44px]">
                 <option>All Baths</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
               </select>
               <ChevronDown className="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400 pointer-events-none" />
             </div>
 
             {/* All Garages */}
-            <div className="relative w-full sm:w-40">
-              <select className="w-full px-4 py-3 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+            <div className="relative w-full">
+              <select className="w-full px-3 py-3 sm:px-4 border border-gray-300 rounded-md bg-white text-gray-700 appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-base min-h-[44px]">
                 <option>All Garages</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
               </select>
               <ChevronDown className="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400 pointer-events-none" />
@@ -152,7 +152,7 @@ export default function PropertySearchFilters() {
         <div className="mt-4">
           <button
             onClick={() => setShowFeatures(!showFeatures)}
-            className="text-gray-500 hover:text-blue-600 text-sm font-medium flex items-center gap-1"
+            className="text-gray-500 hover:text-blue-600 text-sm font-medium flex items-center gap-1 min-h-[44px] px-4 py-3 text-base"
           >
             + Looking for certain features
           </button>

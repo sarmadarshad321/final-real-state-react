@@ -151,12 +151,12 @@ export default function PropertiesSection() {
   const totalPages = Math.ceil(properties.length / 5);
 
   return (
-    <div className="mx-auto px-4 py-12 bg-gray-50 w-full">
+    <div className="mx-auto px-3 sm:px-4 py-8 sm:py-12 bg-gray-50 w-full">
       {/* Header */}
       <div className="text-center mb-12 max-w-2xl mx-auto">
         <div className="text-blue-500 text-sm font-medium mb-2">Recent</div>
-        <h2 className="text-3xl font-bold text-gray-900 mb-2">Properties</h2>
-        <p className="text-gray-600">
+        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Properties</h2>
+        <p className="text-gray-600 text-base">
           Check out some of our latest properties.
         </p>
       </div>
@@ -197,7 +197,7 @@ export default function PropertiesSection() {
           <button
             key={index + 1}
             onClick={() => setCurrentPage(index + 1)}
-            className={`w-10 h-10 rounded-[5px] flex items-center justify-center font-medium transition-colors ${
+            className={`min-w-[44px] min-h-[44px] rounded-[5px] flex items-center justify-center font-medium transition-colors ${
               currentPage === index + 1
                 ? "bg-blue-500 text-white"
                 : "bg-gray-100 text-gray-700 hover:bg-gray-200"
@@ -218,7 +218,7 @@ function PropertyCard({ property, likedProperties, toggleLike, getTypeColor }) {
       className="block bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition-shadow duration-300 cursor-pointer"
     >
       {/* Image Container */}
-      <div className="relative h-52 sm:h-64 lg:h-72 overflow-hidden">
+      <div className="relative h-48 sm:h-56 md:h-64 lg:h-72 overflow-hidden">
         <img
           src={property.image}
           alt={property.title}
@@ -227,9 +227,9 @@ function PropertyCard({ property, likedProperties, toggleLike, getTypeColor }) {
 
         {/* Property Type Badge */}
         <div
-          className={`absolute top-4 left-4 ${getTypeColor(
+          className={`absolute top-2 left-2 sm:top-4 sm:left-4 ${getTypeColor(
             property.type
-          )} text-white px-3 py-1 rounded-md text-sm font-medium`}
+          )} text-white px-2 py-1 sm:px-3 text-xs sm:text-sm font-medium rounded-md`}
         >
           {property.type}
         </div>
@@ -242,7 +242,7 @@ function PropertyCard({ property, likedProperties, toggleLike, getTypeColor }) {
               e.stopPropagation();
               toggleLike(property.id);
             }}
-            className={`w-8 h-8 rounded-full flex items-center justify-center transition-colors ${
+            className={`w-10 h-10 sm:w-8 sm:h-8 rounded-full flex items-center justify-center transition-colors ${
               likedProperties.has(property.id)
                 ? "bg-red-500 text-white"
                 : "bg-white/80 text-gray-700 hover:bg-white"

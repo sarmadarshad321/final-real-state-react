@@ -102,7 +102,7 @@ function Navbar() {
           {/* Submit Button */}
           <Link
             to="/submit"
-            className="bg-cyan-500 px-4 sm:px-5 py-2 rounded-md hover:bg-cyan-600 transition-colors text-sm"
+            className="bg-cyan-500 px-4 sm:px-5 py-3 rounded-md hover:bg-cyan-600 transition-colors text-sm"
           >
             Submit
           </Link>
@@ -112,7 +112,7 @@ function Navbar() {
         <div className="md:hidden flex items-center">
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="text-white focus:outline-none"
+            className="text-white focus:outline-none p-3"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -124,7 +124,7 @@ function Navbar() {
         <div className="md:hidden mt-2 bg-black/80 px-4 py-4 space-y-2 rounded-b-lg text-white">
           <Link
             to="/"
-            className="block px-4 py-2 hover:bg-blue-700 rounded-md"
+            className="block px-4 py-3 hover:bg-blue-700 rounded-md min-h-[44px] text-base"
           >
             Home
           </Link>
@@ -135,7 +135,7 @@ function Navbar() {
               onClick={() =>
                 setDropdown(dropdown === "properties" ? null : "properties")
               }
-              className="w-full flex justify-between items-center px-4 py-2 hover:bg-blue-700 rounded-md"
+              className="w-full flex justify-between items-center px-4 py-3 hover:bg-blue-700 rounded-md min-h-[44px] text-base"
             >
               <span>List Layout</span>
               <ChevronDown
@@ -149,7 +149,7 @@ function Navbar() {
               <div className="pl-6">
                 <Link
                   to="/property/1"
-                  className="block px-4 py-2 text-sm hover:bg-gray-600 rounded-md"
+                  className="block px-4 py-3 text-sm hover:bg-gray-600 rounded-md min-h-[44px] text-base"
                 >
                   Property Detail
                 </Link>
@@ -163,7 +163,7 @@ function Navbar() {
               onClick={() =>
                 setDropdown(dropdown === "agents" ? null : "agents")
               }
-              className="w-full flex justify-between items-center px-4 py-2 hover:bg-blue-700 rounded-md"
+              className="w-full flex justify-between items-center px-4 py-3 hover:bg-blue-700 rounded-md min-h-[44px] text-base"
             >
               <span>Agents</span>
               <ChevronDown
@@ -177,7 +177,7 @@ function Navbar() {
               <div className="pl-6">
                 <Link
                   to="/agent/1"
-                  className="block px-4 py-2 text-sm hover:bg-gray-600 rounded-md"
+                  className="block px-4 py-3 text-sm hover:bg-gray-600 rounded-md min-h-[44px] text-base"
                 >
                   Agent Detail
                 </Link>
@@ -187,7 +187,7 @@ function Navbar() {
 
           <Link
             to="/submit"
-            className="block px-4 py-2 hover:bg-blue-700 rounded-md"
+            className="block px-4 py-3 hover:bg-blue-700 rounded-md min-h-[44px] text-base"
           >
             Submit
           </Link>
