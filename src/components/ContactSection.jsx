@@ -51,10 +51,10 @@ export default function ContactFormSection() {
       </div>
 
       {/* Content Container */}
-      <div className="relative z-10 flex flex-col lg:flex-row mx-0 sm:mx-2 md:mx-4 lg:mx-8 gap-4 lg:gap-0">
+      <div className="relative z-10 flex flex-col lg:flex-row max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 gap-6 lg:gap-8">
         {/* Left Side - Form */}
-        <div className="w-full lg:w-1/2 flex items-center justify-center p-3 sm:p-4 lg:p-6">
-          <div className="bg-white rounded-lg shadow-2xl p-4 sm:p-5 md:p-6 w-full max-w-full sm:max-w-md">
+        <div className="w-full lg:w-1/2 flex items-center justify-center">
+          <div className="bg-white rounded-lg shadow-2xl p-5 sm:p-6 md:p-8 w-full">
             <div className="space-y-3">
               {/* Mr Field */}
               <div>
@@ -200,7 +200,7 @@ export default function ContactFormSection() {
 
         {/* Right Side - Content */}
         <div className="w-full lg:w-1/2 flex items-center justify-center p-4 sm:p-6 lg:p-8">
-          <div className="text-black lg:text-white max-w-md text-center lg:text-left">
+          <div className="text-gray-900 lg:text-white max-w-md text-center lg:text-left">
             <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold mb-4 sm:mb-6 leading-tight">
               Manage All your Company's relationships and interactions through
               integrated CRM
