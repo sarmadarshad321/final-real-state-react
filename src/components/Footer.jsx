@@ -22,7 +22,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="relative text-[#AAD3F5] py-16 sm:py-20 md:py-24 px-4 sm:px-6 md:px-10 text-sm min-h-[400px]">
+    <footer className="relative text-[#AAD3F5] py-12 sm:py-16 md:py-20 px-3 sm:px-4 md:px-8 text-sm sm:text-base min-h-[400px]">
       {/* Clip-Path Background */}
       <div
         className="absolute inset-0"
@@ -40,18 +40,18 @@ export default function Footer() {
           <img
             src="https://sample.realhomes.io/modern03/wp-content/uploads/sites/4/2021/11/rh-footer-logo.png"
             alt="Real Homes Logo"
-            className="h-12 w-auto"
+            className="h-10 sm:h-12 w-auto"
           />
-          <span className="text-[#CCE6FF] font-semibold">
+          <span className="text-sm sm:text-base text-[#CCE6FF] font-semibold">
             / Simply #1 Real Estate Theme
           </span>
         </div>
 
         {/* Main Content */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 lg:gap-10">
           {/* Quick Links */}
           <div>
-            <h4 className="text-white font-semibold mb-4">Quick Links</h4>
+            <h4 className="text-white font-semibold mb-4 text-base sm:text-lg">Quick Links</h4>
             <div className="grid grid-cols-2 gap-2">
               {quickLinks.map((link, index) => (
                 <a

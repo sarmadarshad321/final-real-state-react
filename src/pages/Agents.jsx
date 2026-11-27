@@ -122,7 +122,7 @@ const Agent = () => {
 
       {/* Hero Section */}
       <section
-        className="relative bg-cover bg-center text-white h-[300px]"
+        className="relative bg-cover bg-center text-white h-[200px] sm:h-[250px] md:h-[300px]"
         style={{
           backgroundImage:
             "url('https://www.craftedbeds.co.uk/cdn/shop/articles/c6229643564835.57f4204983b16.jpg?v=1654414798')",
@@ -132,16 +132,16 @@ const Agent = () => {
         <div className="absolute inset-0 bg-blue-950/70"></div>
 
         {/* Hero Content */}
-        <div className="relative max-w-7xl mx-auto px-10 ml-25">
-          <h1 className="text-3xl font-bold mb-6 pt-45">Our Agents</h1>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center h-full">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold">Our Agents</h1>
         </div>
       </section>
 
       {/* Filters - placed just below hero section */}
-      <div className="relative max-w-7xl mx-auto px-4 -mt-15 ml-25 mr-25">
-        <div className="bg-white rounded-2xl p-6 flex flex-col md:flex-row flex-wrap gap-6 shadow-xl border border-gray-100">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 sm:-mt-12 md:-mt-16">
+        <div className="bg-white rounded-2xl p-4 sm:p-6 flex flex-col md:flex-row flex-wrap gap-4 sm:gap-6 shadow-xl border border-gray-100">
           {/* Location */}
-          <div className="flex-1 w-full md:min-w-60">
+          <div className="flex-1 w-full md:min-w-[200px]">
             <label className="block text-gray-800 font-medium text-sm mb-2">
               Location
             </label>
@@ -180,8 +180,8 @@ const Agent = () => {
           </div>
 
           {/* Search Button */}
-          <div className="flex items-end">
-            <button className="bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center gap-2 shadow-md hover:shadow-lg">
+          <div className="flex items-end w-full md:w-auto">
+            <button className="w-full md:w-auto bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 min-h-[44px] rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center justify-center gap-2 shadow-md hover:shadow-lg">
               <Search className="w-5 h-5" />
               <span>Search</span>
             </button>
@@ -190,18 +190,18 @@ const Agent = () => {
       </div>
 
       {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-4 py-12 flex flex-col lg:flex-row gap-8 flex-1">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 flex flex-col lg:flex-row gap-6 lg:gap-8 flex-1">
         {/* Agents List */}
         <div className="flex-1">
           <div className="space-y-6">
             {agents.map((agent) => (
               <div
                 key={agent.id}
-                className="bg-white rounded-lg shadow-sm border border-gray-200 p-4 h-[200px]"
+                className="bg-white rounded-lg shadow-sm border border-gray-200 p-4 sm:p-6 min-h-[200px]"
               >
                 <div className="flex flex-col md:flex-row gap-4">
                   {/* Agent Photo */}
-                  <div className="flex-shrink-0 flex justify-center md:justify-center">
+                  <div className="flex-shrink-0 flex justify-center mb-4 md:mb-0">
                     <img
                       src={agent.image}
                       alt={agent.name}
@@ -254,7 +254,7 @@ const Agent = () => {
                     </p>
 
                     {/* Contact Info */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1 text-xs">
                       <div className="space-y-1">
                         <div className="flex items-center space-x-1">
                           <span className="text-gray-600">Office:</span>
@@ -295,7 +295,7 @@ const Agent = () => {
 
 
         {/* Sidebar */}
-        <aside className="w-full lg:w-80">
+        <aside className="w-full lg:w-80 lg:flex-shrink-0">
           <div className="bg-gray-50 rounded-lg p-6">
             <h3 className="text-lg font-semibold text-gray-900 mb-4">
               Property Types

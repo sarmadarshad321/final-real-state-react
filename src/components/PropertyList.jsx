@@ -259,7 +259,7 @@ function PropertyCard({ property, likedProperties, toggleLike, getTypeColor }) {
               e.preventDefault();
               e.stopPropagation();
             }}
-            className="w-8 h-8 bg-white/80 hover:bg-white text-gray-700 rounded-full flex items-center justify-center transition-colors"
+            className="w-10 h-10 sm:w-8 sm:h-8 bg-white/80 hover:bg-white text-gray-700 rounded-full flex items-center justify-center transition-colors"
           >
             <Share2 className="w-4 h-4" />
           </button>
@@ -275,27 +275,27 @@ function PropertyCard({ property, likedProperties, toggleLike, getTypeColor }) {
 
         {/* Bottom Right Icons */}
         <div className="absolute bottom-4 right-4 flex gap-1">
-          <div className="w-6 h-6 bg-white/80 rounded flex items-center justify-center">
+          <div className="w-8 h-8 sm:w-6 sm:h-6 bg-white/80 rounded flex items-center justify-center">
             <span className="text-xs">📷</span>
           </div>
-          <div className="w-6 h-6 bg-white/80 rounded flex items-center justify-center">
+          <div className="w-8 h-8 sm:w-6 sm:h-6 bg-white/80 rounded flex items-center justify-center">
             <span className="text-xs">🎥</span>
           </div>
         </div>
       </div>
 
       {/* Content */}
-      <div className="p-6">
-        <h3 className="text-lg font-semibold text-gray-900 mb-2">
+      <div className="p-4 sm:p-5 md:p-6">
+        <h3 className="text-base sm:text-lg font-semibold text-gray-900 mb-2">
           {property.title}
         </h3>
 
-        <div className="text-2xl font-bold text-blue-600 mb-4">
+        <div className="text-xl sm:text-2xl font-bold text-blue-600 mb-3 sm:mb-4">
           {property.price}
         </div>
 
         {/* Property Details */}
-        <div className="flex items-center justify-between text-gray-600 text-sm flex-wrap gap-2">
+        <div className="flex items-center justify-between text-gray-600 text-sm sm:text-base flex-wrap gap-2">
           <div className="flex items-center gap-4 flex-wrap">
             {property.bedrooms && (
               <div className="flex items-center gap-1">

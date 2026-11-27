@@ -98,7 +98,7 @@ export default function PropertiesPage() {
 
       {/* Hero + Filters */}
       <section
-        className="relative bg-cover bg-center text-white h-[300px]"
+        className="relative bg-cover bg-center text-white h-[200px] sm:h-[250px] md:h-[300px]"
         style={{
           backgroundImage:
             "url('https://www.craftedbeds.co.uk/cdn/shop/articles/c6229643564835.57f4204983b16.jpg?v=1654414798')",
@@ -109,16 +109,16 @@ export default function PropertiesPage() {
 
 
         {/* Hero Content */}
-        <div className="relative max-w-7xl mx-auto px-10 ml-25">
-          <h1 className="text-3xl font-bold mb-6 pt-45">List Layouts</h1>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center h-full">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold">List Layouts</h1>
         </div>
       </section>
 
       {/* Filters - placed just below hero section */}
-      <div className="relative max-w-7xl mx-auto px-4 -mt-15 ml-25 mr-25">
-        <div className="bg-white rounded-2xl p-6 flex flex-col md:flex-row flex-wrap gap-6 shadow-xl border border-gray-100">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 sm:-mt-12 md:-mt-16">
+        <div className="bg-white rounded-2xl p-4 sm:p-6 flex flex-col md:flex-row flex-wrap gap-4 sm:gap-6 shadow-xl border border-gray-100">
           {/* Location */}
-          <div className="flex-1 w-full md:min-w-60">
+          <div className="flex-1 w-full md:min-w-[200px]">
             <label className="block text-gray-800 font-medium text-sm mb-2">
               Location
             </label>
@@ -133,7 +133,7 @@ export default function PropertiesPage() {
             </select>
           </div>
           {/* Sort By */}
-          <div className="flex-1 w-full md:min-w-60">
+          <div className="flex-1 w-full md:min-w-[200px]">
             <label className="block text-gray-800 font-medium text-sm mb-2">
               Sort By
             </label>
@@ -149,8 +149,8 @@ export default function PropertiesPage() {
           </div>
 
           {/* Search Button */}
-          <div className="flex items-end">
-            <button className="bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center gap-2 shadow-md hover:shadow-lg">
+          <div className="flex items-end w-full md:w-auto">
+            <button className="w-full md:w-auto bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 min-h-[44px] rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center justify-center gap-2 shadow-md hover:shadow-lg">
               <Search className="w-5 h-5" />
               <span>Search</span>
             </button>
@@ -159,12 +159,12 @@ export default function PropertiesPage() {
       </div>
 
       {/* Map */}
-      <div className="max-w-7xl mx-auto px-4 mt-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
         <CityMap city={selectedCity} />
       </div>
 
       {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-4 py-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
         <div className="flex flex-col lg:flex-row gap-8">
           {/* Properties List */}
           <div className="flex-1">
@@ -180,7 +180,7 @@ export default function PropertiesPage() {
                 >
                   <div className="flex flex-col md:flex-row">
                     {/* Image */}
-                    <div className="w-full md:w-64 h-48 relative">
+                    <div className="w-full md:w-64 h-48 md:h-auto md:aspect-[4/3] relative flex-shrink-0">
                       <img
                         src={prop.image}
                         alt={prop.title}
@@ -205,22 +205,22 @@ export default function PropertiesPage() {
                     </div>
 
                     {/* Details */}
-                    <div className="flex-1 p-6">
-                      <div className="flex justify-between items-start mb-3">
-                        <div>
+                    <div className="flex-1 p-4 sm:p-6">
+                      <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-3 gap-2">
+                        <div className="flex-1">
                           <Link
                             to={`/property/${prop.id}`}
-                            className="text-xl font-semibold text-gray-900 mb-1 hover:text-blue-600 cursor-pointer block"
+                            className="text-lg sm:text-xl font-semibold text-gray-900 mb-1 hover:text-blue-600 cursor-pointer block"
                           >
                             {prop.title}
                           </Link>
-                          <p className="text-gray-600 flex items-center">
-                            <MapPin className="w-4 h-4 mr-1" />
+                          <p className="text-gray-600 flex items-center text-sm sm:text-base">
+                            <MapPin className="w-4 h-4 mr-1 flex-shrink-0" />
                             {prop.location}
                           </p>
                         </div>
-                        <div className="text-right">
-                          <div className="text-2xl font-bold text-blue-600">
+                        <div className="text-left sm:text-right">
+                          <div className="text-xl sm:text-2xl font-bold text-blue-600">
                             ${prop.price.toLocaleString()}
                           </div>
                           <div className="text-sm text-gray-500">{prop.status}</div>
@@ -229,7 +229,7 @@ export default function PropertiesPage() {
                       <p className="text-gray-600 text-sm mb-4 leading-relaxed">
                         {prop.description}
                       </p>
-                      <div className="flex items-center space-x-6 mb-4 text-sm text-gray-600">
+                      <div className="flex flex-wrap items-center gap-4 sm:gap-6 mb-4 text-sm text-gray-600">
                         <span className="flex items-center space-x-1">
                           <Bed className="w-4 h-4" /> <span>{prop.beds}</span>
                         </span>
@@ -265,11 +265,11 @@ export default function PropertiesPage() {
             </div>
 
             {/* Pagination */}
-            <div className="flex justify-center items-center gap-2 mt-6">
+            <div className="flex justify-center items-center flex-wrap gap-2 mt-6">
               <button
                 onClick={() => handlePageChange(currentPage - 1)}
                 disabled={currentPage === 1}
-                className="px-4 py-2 text-white rounded-full bg-blue-600 disabled:opacity-50"
+                className="px-4 py-2 min-h-[44px] min-w-[44px] text-white rounded-full bg-blue-600 disabled:opacity-50 touch-manipulation"
               >
                 Prev
               </button>
@@ -277,7 +277,7 @@ export default function PropertiesPage() {
                 <button
                   key={num}
                   onClick={() => handlePageChange(num)}
-                  className={`px-4 py-2 rounded-full ${currentPage === num
+                  className={`px-4 py-2 min-h-[44px] min-w-[44px] rounded-full touch-manipulation ${currentPage === num
                     ? "bg-blue-600 text-white"
                     : "bg-gray-200 hover:bg-gray-300"
                     }`}
@@ -288,7 +288,7 @@ export default function PropertiesPage() {
               <button
                 onClick={() => handlePageChange(currentPage + 1)}
                 disabled={currentPage === totalPages}
-                className="px-4 py-2 text-white rounded-full bg-blue-600 disabled:opacity-50"
+                className="px-4 py-2 min-h-[44px] min-w-[44px] text-white rounded-full bg-blue-600 disabled:opacity-50 touch-manipulation"
               >
                 Next
               </button>

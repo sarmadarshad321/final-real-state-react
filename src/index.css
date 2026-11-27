@@ -1,6 +1,25 @@
 @import "tailwindcss";
+
+/* Global box-sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Responsive images */
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Minimum readable font size */
+body {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
 .clip-diagonal {
   clip-path: polygon(0 5%, 100% 0%, 100% 95%, 0% 100%);
 }
+
 /* index.css */
 @import url("https://unpkg.com/leaflet/dist/leaflet.css");

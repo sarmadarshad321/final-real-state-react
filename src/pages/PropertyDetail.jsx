@@ -101,7 +101,7 @@ const PropertyDetail = () => {
       </header>
       {/* Hero Section with Search */}
       <section
-        className="relative bg-cover bg-center text-white h-[300px]"
+        className="relative bg-cover bg-center text-white h-[200px] sm:h-[250px] md:h-[300px]"
         style={{
           backgroundImage:
             "url('https://www.craftedbeds.co.uk/cdn/shop/articles/c6229643564835.57f4204983b16.jpg?v=1654414798')",
@@ -111,19 +111,16 @@ const PropertyDetail = () => {
         <div className="absolute inset-0 bg-blue-950/70"></div>
 
         {/* Hero Content */}
-        <div className="relative max-w-7xl mx-auto px-6 lg:px-8 h-[350px] flex flex-col justify-center">
-          {/* Heading Wrapper */}
-          <div className="relative max-w-7xl mx-auto px-8 ml-15 mr-15">
-            <h1 className="text-2xl md:text-4xl font-medium">{propertyData.title}</h1>
-          </div>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+          <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-medium">{propertyData.title}</h1>
         </div>
       </section>
 
       {/* Filters - placed just below hero section */}
-      <div className="relative max-w-7xl mx-auto px-4 -mt-15 ml-25 mr-25">
-        <div className="bg-white rounded-2xl p-6 flex flex-col md:flex-row flex-wrap gap-6 shadow-xl border border-gray-100">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 sm:-mt-12 md:-mt-16">
+        <div className="bg-white rounded-2xl p-4 sm:p-6 flex flex-col md:flex-row flex-wrap gap-4 sm:gap-6 shadow-xl border border-gray-100">
           {/* Location */}
-          <div className="flex-1 w-full md:min-w-60">
+          <div className="flex-1 w-full md:min-w-[200px]">
             <label className="block text-sm font-medium text-gray-700 mb-2">
               Location
             </label>
@@ -147,11 +144,11 @@ const PropertyDetail = () => {
           </div>
 
           {/* Property Status */}
-          <div className="flex-1 w-full md:min-w-60">
+          <div className="flex-1 w-full md:min-w-[200px]">
             <label className="block text-sm font-medium text-gray-700 mb-2">
               Property Status
             </label>
-            <select className="w-full px-3 py-2 border border-gray-300 rounded-md text-gray-900">
+            <select className="w-full px-3 py-2 text-base border border-gray-300 rounded-md text-gray-900 min-h-[44px]">
               <option>Any Status</option>
               <option>For Sale</option>
               <option>For Rent</option>
@@ -159,8 +156,8 @@ const PropertyDetail = () => {
           </div>
 
           {/* Search Button */}
-          <div className="flex items-end">
-            <button className="bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center gap-2 shadow-md hover:shadow-lg">
+          <div className="flex items-end w-full md:w-auto">
+            <button className="w-full md:w-auto bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 min-h-[44px] rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center justify-center gap-2 shadow-md hover:shadow-lg">
               <Search className="w-5 h-5" />
               <span>Search</span>
             </button>
@@ -169,9 +166,9 @@ const PropertyDetail = () => {
       </div>
 
       {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-25">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-12">
         {/* Breadcrumb */}
-        <div className="flex items-center space-x-2 text-sm text-gray-600 mb-6">
+        <div className="flex items-center flex-wrap space-x-2 text-sm text-gray-600 mb-6">
           <a href="#" className="hover:text-blue-600">Home</a>
           <span>/</span>
           <a href="#" className="hover:text-blue-600">Properties</a>
@@ -179,9 +176,9 @@ const PropertyDetail = () => {
           <span className="text-gray-900">{propertyData.title}</span>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
           {/* Left Column - Main Content */}
-          <div className="lg:col-span-2 space-y-8">
+          <div className="lg:col-span-2 space-y-6 lg:space-y-8">
             {/* Property Header */}
             <div className="bg-white rounded-lg shadow-sm p-6">
               <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-4 mb-4">
@@ -203,7 +200,7 @@ const PropertyDetail = () => {
 
             {/* Image Gallery */}
             <div className="bg-white rounded-lg shadow-sm overflow-hidden">
-              <div className="relative h-96 md:h-[500px]">
+              <div className="relative h-64 sm:h-80 md:h-96 lg:h-[500px]">
                 <img
                   src={propertyData.images[currentImageIndex]}
                   alt={propertyData.title}
@@ -213,35 +210,35 @@ const PropertyDetail = () => {
                 {/* Navigation Arrows */}
                 <button
                   onClick={prevImage}
-                  className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75"
+                  className="absolute left-2 sm:left-4 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 sm:p-3 rounded-full hover:bg-opacity-75 min-w-[44px] min-h-[44px] flex items-center justify-center"
                 >
-                  <ChevronLeft className="w-6 h-6" />
+                  <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
                 </button>
                 <button
                   onClick={nextImage}
-                  className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75"
+                  className="absolute right-2 sm:right-4 top-1/2 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-2 sm:p-3 rounded-full hover:bg-opacity-75 min-w-[44px] min-h-[44px] flex items-center justify-center"
                 >
-                  <ChevronRight className="w-6 h-6" />
+                  <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
                 </button>
 
                 {/* Action Buttons */}
-                <div className="absolute top-4 right-4 flex space-x-2">
-                  <button className="bg-white bg-opacity-90 p-2 rounded hover:bg-opacity-100">
+                <div className="absolute top-2 sm:top-4 right-2 sm:right-4 flex space-x-2">
+                  <button className="bg-white bg-opacity-90 p-2 sm:p-3 rounded hover:bg-opacity-100 min-w-[44px] min-h-[44px] flex items-center justify-center">
                     <Heart className="w-5 h-5" />
                   </button>
-                  <button className="bg-white bg-opacity-90 p-2 rounded hover:bg-opacity-100">
+                  <button className="bg-white bg-opacity-90 p-2 sm:p-3 rounded hover:bg-opacity-100 min-w-[44px] min-h-[44px] flex items-center justify-center">
                     <Share2 className="w-5 h-5" />
                   </button>
                 </div>
               </div>
 
               {/* Image Thumbnails */}
-              <div className="flex p-4 space-x-2 overflow-x-auto">
+              <div className="flex p-4 space-x-2 overflow-x-auto scrollbar-thin">
                 {propertyData.images.map((image, index) => (
                   <button
                     key={index}
                     onClick={() => setCurrentImageIndex(index)}
-                    className={`flex-shrink-0 w-20 h-20 rounded overflow-hidden border-2 ${index === currentImageIndex ? 'border-blue-500' : 'border-transparent'
+                    className={`flex-shrink-0 w-16 h-16 sm:w-20 sm:h-20 rounded overflow-hidden border-2 min-w-[44px] min-h-[44px] ${index === currentImageIndex ? 'border-blue-500' : 'border-transparent'
                       }`}
                   >
                     <img src={image} alt={`View ${index + 1}`} className="w-full h-full object-cover" />
@@ -328,9 +325,10 @@ const PropertyDetail = () => {
             </div>
 
             {/* Property Details Table */}
-            <div className="bg-white rounded-lg shadow-md p-6">
-              <h3 className="text-xl font-semibold mb-6 text-blue-700 border-b pb-2">Property Details</h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 text-sm">
+            <div className="bg-white rounded-lg shadow-md p-4 sm:p-6">
+              <h3 className="text-lg sm:text-xl font-semibold mb-4 sm:mb-6 text-blue-700 border-b pb-2">Property Details</h3>
+              <div className="overflow-x-auto">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 text-sm min-w-[280px]">
                 {[
                   { label: "Property ID", value: propertyData.propertyId },
                   { label: "Property Type", value: propertyData.propertyType },
@@ -371,8 +369,8 @@ const PropertyDetail = () => {
               <div className="space-y-6">
                 {/* Rating Bar */}
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-                  <span className="text-center sm:text-left">Energy Efficiency Rating</span>
-                  <div className="flex flex-wrap justify-center gap-2">
+                  <span className="text-center sm:text-left text-sm sm:text-base">Energy Efficiency Rating</span>
+                  <div className="flex flex-wrap justify-center sm:justify-end gap-2">
                     {['A', 'B', 'C', 'D', 'E', 'F', 'G'].map((letter, index) => (
                       <div
                         key={letter}
@@ -431,7 +429,7 @@ const PropertyDetail = () => {
           </div>
 
           {/* Right Sidebar */}
-          <div className="space-y-6">
+          <div className="space-y-6 lg:order-last order-first lg:sticky lg:top-4 lg:self-start">
             {/* Agent Card */}
             <div className="bg-white rounded-lg shadow-sm p-6">
               <div className="flex items-center space-x-2 mb-4">
@@ -458,15 +456,15 @@ const PropertyDetail = () => {
                 <p>Email: {propertyData.agent.email}</p>
               </div>
 
-              <button className="w-full bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700 mb-2">
+              <button className="w-full bg-blue-600 text-white py-3 px-4 rounded hover:bg-blue-700 min-h-[44px] font-medium">
                 Send Message
               </button>
 
               <div className="grid grid-cols-2 gap-2">
-                <button className="bg-green-600 text-white py-2 px-4 rounded hover:bg-green-700 text-sm">
+                <button className="bg-green-600 text-white py-3 px-4 rounded hover:bg-green-700 text-sm font-medium min-h-[44px]">
                   Call
                 </button>
-                <button className="bg-gray-600 text-white py-2 px-4 rounded hover:bg-gray-700 text-sm">
+                <button className="bg-gray-600 text-white py-3 px-4 rounded hover:bg-gray-700 text-sm font-medium min-h-[44px]">
                   WhatsApp
                 </button>
               </div>
@@ -481,7 +479,7 @@ const PropertyDetail = () => {
                   <input
                     type="text"
                     defaultValue={`$${propertyData.price.toLocaleString()}`}
-                    className="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
+                    className="w-full px-3 py-2 text-base border border-gray-300 rounded focus:outline-none focus:border-blue-500 min-h-[44px]"
                   />
                 </div>
                 <div>
@@ -489,7 +487,7 @@ const PropertyDetail = () => {
                   <input
                     type="text"
                     defaultValue="$170,000"
-                    className="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
+                    className="w-full px-3 py-2 text-base border border-gray-300 rounded focus:outline-none focus:border-blue-500 min-h-[44px]"
                   />
                 </div>
                 <div>
@@ -497,7 +495,7 @@ const PropertyDetail = () => {
                   <input
                     type="text"
                     defaultValue="3.5"
-                    className="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
+                    className="w-full px-3 py-2 text-base border border-gray-300 rounded focus:outline-none focus:border-blue-500 min-h-[44px]"
                   />
                 </div>
                 <div>
@@ -505,10 +503,10 @@ const PropertyDetail = () => {
                   <input
                     type="text"
                     defaultValue="30"
-                    className="w-full px-3 py-2 border border-gray-300 rounded focus:outline-none focus:border-blue-500"
+                    className="w-full px-3 py-2 text-base border border-gray-300 rounded focus:outline-none focus:border-blue-500 min-h-[44px]"
                   />
                 </div>
-                <button className="w-full bg-blue-600 text-white py-2 px-4 rounded hover:bg-blue-700">
+                <button className="w-full bg-blue-600 text-white py-3 px-4 rounded hover:bg-blue-700 min-h-[44px] font-medium">
                   Calculate
                 </button>
                 <div className="bg-gray-50 p-4 rounded text-center">

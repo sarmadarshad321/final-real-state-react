@@ -2,14 +2,14 @@ import React from 'react';
 
 const AgentCard = ({ name, phone, email, image, propertiesCount, isVerified }) => {
   return (
-    <div className="relative bg-gray-100 rounded-xl shadow-md pt-16 pb-6 px-4 text-center 
+    <div className="relative bg-gray-100 rounded-xl shadow-md pt-14 sm:pt-16 pb-5 sm:pb-6 px-3 sm:px-4 text-center 
                     transition transform hover:-translate-y-3 hover:shadow-2xl duration-300 ease-in-out group">
       {/* Agent Image - Overlapping effect */}
-      <div className="absolute -top-12 left-1/2 transform -translate-x-1/2">
+      <div className="absolute -top-10 sm:-top-12 left-1/2 transform -translate-x-1/2">
         <img
           src={image}
           alt={name}
-          className="w-24 h-24 rounded-full object-cover border-4 border-white 
+          className="w-20 h-20 sm:w-24 sm:h-24 rounded-full object-cover border-4 border-white 
                      shadow-md transition transform duration-300 group-hover:scale-105 
                      group-hover:border-blue-400"
         />
@@ -17,7 +17,7 @@ const AgentCard = ({ name, phone, email, image, propertiesCount, isVerified }) =
 
       {/* Agent Name with Verification */}
       <div className="flex items-center justify-center gap-1 mb-2 mt-2">
-        <h3 className="text-lg font-semibold text-gray-800">{name}</h3>
+        <h3 className="text-base sm:text-lg font-semibold text-gray-800">{name}</h3>
         {isVerified && (
           <svg className="w-5 h-5 text-blue-500" fill="currentColor" viewBox="0 0 20 20">
             <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
@@ -26,14 +26,14 @@ const AgentCard = ({ name, phone, email, image, propertiesCount, isVerified }) =
       </div>
 
       {/* Phone Number */}
-      <p className="text-blue-500 text-sm mb-1">{phone}</p>
+      <p className="text-blue-500 text-sm sm:text-base mb-1">{phone}</p>
 
       {/* Email */}
-      <p className="text-gray-600 text-sm mb-6">{email}</p>
+      <p className="text-gray-600 text-sm sm:text-base mb-6">{email}</p>
 
       {/* Properties Count */}
       <div>
-        <div className="text-3xl font-bold text-blue-500 mb-1">{propertiesCount}</div>
+        <div className="text-2xl sm:text-3xl font-bold text-blue-500 mb-1">{propertiesCount}</div>
         <div className="text-gray-600 text-sm">Listed Properties</div>
       </div>
     </div>
@@ -77,12 +77,12 @@ export default function OurAgentsSection() {
   ];
 
   return (
-    <div className="bg-gray-50 py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
+    <div className="bg-gray-50 py-8 sm:py-12 md:py-16 px-3 sm:px-4 md:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-10 sm:mb-12">
           <p className="text-blue-500 text-sm font-medium mb-2">Meet</p>
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-800 mb-4">Our Agents</h2>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-3 sm:mb-4">Our Agents</h2>
 
           <p className="text-gray-600 text-base sm:text-lg">
             We have best team to help you find best deal
@@ -90,7 +90,7 @@ export default function OurAgentsSection() {
         </div>
 
         {/* Agents Grid */}
-        <div className=" mt-18 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-18 sm:gap-8">
+        <div className="mt-16 sm:mt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-16 sm:gap-20 md:gap-8">
           {agents.map((agent, index) => (
             <AgentCard key={index} {...agent} />
           ))}

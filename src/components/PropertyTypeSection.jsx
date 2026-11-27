@@ -38,7 +38,7 @@ export default function PropertyTypesSection() {
           {propertyTypes.map((type) => (
             <div
               key={type.id}
-              className="relative w-full h-64 rounded-2xl overflow-hidden group cursor-pointer shadow-lg hover:shadow-xl transition-shadow duration-300"
+              className="relative w-full min-h-[250px] h-64 rounded-2xl overflow-hidden group cursor-pointer shadow-lg hover:shadow-xl transition-shadow duration-300"
             >
               {/* Background Image */}
               <div
@@ -52,8 +52,8 @@ export default function PropertyTypesSection() {
               </div>
 
               {/* Content */}
-              <div className="relative z-10 p-4 h-full flex flex-col justify-start text-white">
-                <h3 className="text-xl font-bold mb-2">{type.title}</h3>
+              <div className="relative z-10 p-5 h-full flex flex-col justify-start text-white">
+                <h3 className="text-xl sm:text-2xl font-bold mb-2">{type.title}</h3>
                 <p className="text-gray-200 text-sm">{type.properties}</p>
               </div>
             </div>
@@ -62,7 +62,7 @@ export default function PropertyTypesSection() {
           {/* Center Content for Mobile */}
           <div className="w-full flex items-center justify-center p-6 bg-gray-50">
             <div className="text-center max-w-md">
-              <h2 className="text-xl font-bold text-gray-900 mb-4">
+              <h2 className="text-lg sm:text-xl font-bold text-gray-900 mb-4 leading-snug">
                 Configure and customize stuff around your website without going into code.
               </h2>
 

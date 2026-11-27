@@ -29,7 +29,7 @@ export default function ContactFormSection() {
   };
 
   return (
-    <div className="relative bg-gray-50 text-[#AAD3F5] py-6 sm:py-8 md:py-12 px-3 sm:px-4 md:px-6 text-sm">
+    <div className="relative bg-gray-50 text-[#AAD3F5] py-6 sm:py-8 md:py-12 px-2 sm:px-4 md:px-6 text-sm">
       <div
         className="absolute inset-0"
         style={{
@@ -51,11 +51,11 @@ export default function ContactFormSection() {
       </div>
 
       {/* Content Container */}
-      <div className="relative z-10 flex flex-col lg:flex-row mx-2 sm:mx-4 md:mx-8 lg:mx-16 xl:mx-25">
+      <div className="relative z-10 flex flex-col lg:flex-row mx-0 sm:mx-2 md:mx-4 lg:mx-8 gap-4 lg:gap-0">
         {/* Left Side - Form */}
-        <div className="w-full lg:w-1/2 flex items-center justify-center p-2 sm:p-4 lg:p-8">
-          <div className="bg-white rounded-lg shadow-2xl p-3 sm:p-4 w-full max-w-sm sm:max-w-md">
-            <div className="space-y-2">
+        <div className="w-full lg:w-1/2 flex items-center justify-center p-3 sm:p-4 lg:p-6">
+          <div className="bg-white rounded-lg shadow-2xl p-4 sm:p-5 md:p-6 w-full max-w-full sm:max-w-md">
+            <div className="space-y-3">
               {/* Mr Field */}
               <div>
                 <input
@@ -64,7 +64,7 @@ export default function ContactFormSection() {
                   placeholder="Mr"
                   value={formData.mr}
                   onChange={handleInputChange}
-                  className="w-full px-3 sm:px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
               </div>
 
@@ -76,7 +76,7 @@ export default function ContactFormSection() {
                   placeholder="Full Name"
                   value={formData.fullName}
                   onChange={handleInputChange}
-                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
               </div>
 
@@ -88,7 +88,7 @@ export default function ContactFormSection() {
                   placeholder="Mobile"
                   value={formData.mobile}
                   onChange={handleInputChange}
-                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
               </div>
 
@@ -100,7 +100,7 @@ export default function ContactFormSection() {
                   placeholder="Email"
                   value={formData.email}
                   onChange={handleInputChange}
-                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
               </div>
 
@@ -112,7 +112,7 @@ export default function ContactFormSection() {
                   placeholder="Country"
                   value={formData.country}
                   onChange={handleInputChange}
-                  className="px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
                 <input
                   type="text"
@@ -120,7 +120,7 @@ export default function ContactFormSection() {
                   placeholder="City"
                   value={formData.city}
                   onChange={handleInputChange}
-                  className="px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
               </div>
 
@@ -132,7 +132,7 @@ export default function ContactFormSection() {
                   placeholder="State"
                   value={formData.state}
                   onChange={handleInputChange}
-                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
               </div>
 
@@ -144,7 +144,7 @@ export default function ContactFormSection() {
                   placeholder="Address"
                   value={formData.address}
                   onChange={handleInputChange}
-                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
               </div>
 
@@ -156,7 +156,7 @@ export default function ContactFormSection() {
                   placeholder="Word of Mouth"
                   value={formData.howDidYouFind}
                   onChange={handleInputChange}
-                  className="px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
                 <input
                   type="text"
@@ -164,7 +164,7 @@ export default function ContactFormSection() {
                   placeholder="None"
                   value={formData.agent}
                   onChange={handleInputChange}
-                  className="px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-sm"
+                  className="px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 text-base min-h-[44px]"
                 />
               </div>
 
@@ -179,10 +179,10 @@ export default function ContactFormSection() {
                 <textarea
                   name="message"
                   placeholder="Message"
-                  rows="3"
+                  rows="4"
                   value={formData.message}
                   onChange={handleInputChange}
-                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 resize-none text-sm"
+                  className="w-full px-3 sm:px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-500 resize-none text-base min-h-[80px]"
                 />
               </div>
 
@@ -190,7 +190,7 @@ export default function ContactFormSection() {
               <button
                 type="button"
                 onClick={handleSubmit}
-                className="w-full bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 sm:py-3 px-4 rounded-md transition-colors duration-200 text-sm sm:text-base"
+                className="w-full bg-blue-500 hover:bg-blue-600 text-white font-semibold py-3 px-4 rounded-md transition-colors duration-200 text-base min-h-[44px]"
               >
                 Submit
               </button>
@@ -201,11 +201,11 @@ export default function ContactFormSection() {
         {/* Right Side - Content */}
         <div className="w-full lg:w-1/2 flex items-center justify-center p-4 sm:p-6 lg:p-8">
           <div className="text-black lg:text-white max-w-md text-center lg:text-left">
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-bold mb-4 sm:mb-6 leading-tight">
+            <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold mb-4 sm:mb-6 leading-tight">
               Manage All your Company's relationships and interactions through
               integrated CRM
             </h1>
-            <div className="space-y-3 sm:space-y-4 text-xs sm:text-sm">
+            <div className="space-y-3 sm:space-y-4 text-sm sm:text-base">
               <p>
                 New contact will be <span className="underline">Auto Generated</span> on Inquiry Form's Submission.
               </p>

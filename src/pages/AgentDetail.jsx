@@ -77,7 +77,7 @@ const AgentDetail = () => {
       {/* Hero Section */}
       {/* Hero Section */}
       <section
-        className="relative bg-cover bg-center text-white h-[300px]"
+        className="relative bg-cover bg-center text-white h-[200px] sm:h-[250px] md:h-[300px]"
         style={{
           backgroundImage:
             "url('https://www.craftedbeds.co.uk/cdn/shop/articles/c6229643564835.57f4204983b16.jpg?v=1654414798')",
@@ -87,16 +87,16 @@ const AgentDetail = () => {
         <div className="absolute inset-0 bg-blue-950/70"></div>
 
         {/* Hero Content */}
-        <div className="relative max-w-7xl mx-auto px-10 ml-25">
-          <h1 className="text-3xl font-bold mb-6 pt-45">{agent.name}</h1>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center h-full">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold">{agent.name}</h1>
         </div>
       </section>
 
       {/* Filters - placed just below hero section */}
-      <div className="relative max-w-7xl mx-auto px-4 -mt-15 ml-25 mr-25">
-        <div className="bg-white rounded-2xl p-6 flex flex-col md:flex-row flex-wrap gap-6 shadow-xl border border-gray-100">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 sm:-mt-12 md:-mt-16">
+        <div className="bg-white rounded-2xl p-4 sm:p-6 flex flex-col md:flex-row flex-wrap gap-4 sm:gap-6 shadow-xl border border-gray-100">
           {/* Location */}
-          <div className="flex-1 w-full md:min-w-60">
+          <div className="flex-1 w-full md:min-w-[200px]">
             <label className="block text-gray-800 font-medium text-sm mb-2">
               Location
             </label>
@@ -135,8 +135,8 @@ const AgentDetail = () => {
           </div>
 
           {/* Search Button */}
-          <div className="flex items-end">
-            <button className="bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center gap-2 shadow-md hover:shadow-lg">
+          <div className="flex items-end w-full md:w-auto">
+            <button className="w-full md:w-auto bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 min-h-[44px] rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center justify-center gap-2 shadow-md hover:shadow-lg">
               <Search className="w-5 h-5" />
               <span>Search</span>
             </button>
@@ -146,20 +146,20 @@ const AgentDetail = () => {
 
 
       {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-4 py-12">
-        <div className="flex gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+        <div className="flex flex-col lg:flex-row gap-6 lg:gap-8">
           {/* Agent Details */}
           <div className="flex-1">
             {/* Agent Profile Card */}
             <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-8">
               {/* Agent Info */}
-              <div className="flex gap-6 mb-10">
+              <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 mb-6 sm:mb-10">
                 {/* Agent Photo */}
-                <div className="flex-shrink-0">
+                <div className="flex-shrink-0 mx-auto sm:mx-0">
                   <img
                     src={agent.image}
                     alt={agent.name}
-                    className="w-20 h-20 rounded-lg object-cover"
+                    className="w-24 h-24 sm:w-20 sm:h-20 rounded-lg object-cover"
                   />
                 </div>
 
@@ -204,7 +204,7 @@ const AgentDetail = () => {
                   </p>
 
                   {/* Contact Info */}
-                  <div className="grid grid-cols-2 gap-4 text-sm">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
                     <div className="space-y-2">
                       <div className="flex items-center space-x-2">
                         <span className="text-gray-600">Office:</span>
@@ -320,19 +320,19 @@ const AgentDetail = () => {
                 <h3 className="text-lg font-semibold text-gray-900 mb-6">Contact</h3>
 
                 <form className="space-y-4">
-                  <div className="grid grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <input
                         type="text"
                         placeholder="Your Name"
-                        className="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        className="w-full p-3 text-base border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent min-h-[44px]"
                       />
                     </div>
                     <div>
                       <input
                         type="email"
                         placeholder="Your Email"
-                        className="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        className="w-full p-3 text-base border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent min-h-[44px]"
                       />
                     </div>
                   </div>
@@ -341,7 +341,7 @@ const AgentDetail = () => {
                     <input
                       type="text"
                       placeholder="Subject"
-                      className="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      className="w-full p-3 text-base border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent min-h-[44px]"
                     />
                   </div>
 
@@ -349,13 +349,13 @@ const AgentDetail = () => {
                     <textarea
                       placeholder="Your Message"
                       rows="4"
-                      className="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
+                      className="w-full p-3 text-base border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
                     ></textarea>
                   </div>
 
                   <button
                     type="submit"
-                    className="bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center gap-2 shadow-md hover:shadow-lg"
+                    className="w-full sm:w-auto bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-3 min-h-[44px] rounded-xl font-semibold hover:from-cyan-600 hover:to-blue-700 transition-all duration-200 flex items-center justify-center gap-2 shadow-md hover:shadow-lg"
                   >
                     <Send className="w-5 h-5" />
                     <span>Send Message</span>
@@ -372,21 +372,21 @@ const AgentDetail = () => {
 
               <div className="space-y-6">
                 {properties.map((property) => (
-                  <div key={property.id} className="flex gap-4 p-4 border border-gray-200 rounded-lg hover:shadow-md transition-shadow">
-                    <div className="flex-shrink-0">
+                  <div key={property.id} className="flex flex-col sm:flex-row gap-4 p-4 border border-gray-200 rounded-lg hover:shadow-md transition-shadow">
+                    <div className="flex-shrink-0 mx-auto sm:mx-0">
                       <img
                         src={property.image}
                         alt={property.title}
-                        className="w-24 h-20 rounded object-cover"
+                        className="w-full sm:w-24 h-48 sm:h-20 rounded object-cover"
                       />
                     </div>
 
                     <div className="flex-1">
-                      <div className="flex justify-between items-start mb-2">
+                      <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-2 gap-2">
                         <h4 className="font-semibold text-gray-900 hover:text-blue-600 cursor-pointer">
                           {property.title}
                         </h4>
-                        <div className="text-right">
+                        <div className="text-left sm:text-right flex-shrink-0">
                           <div className="text-lg font-bold text-cyan-400">{property.price}</div>
                           <div className="text-xs text-gray-500">For Sale</div>
                         </div>
@@ -394,7 +394,7 @@ const AgentDetail = () => {
 
                       <p className="text-sm text-gray-600 mb-2">{property.location}</p>
 
-                      <div className="flex items-center space-x-4 text-sm text-gray-600">
+                      <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-sm text-gray-600">
                         <div className="flex items-center space-x-1">
                           <Bed className="w-4 h-4" />
                           <span>{property.beds}</span>
@@ -420,7 +420,7 @@ const AgentDetail = () => {
           </div>
 
           {/* Sidebar */}
-          <div className="w-80">
+          <div className="w-full lg:w-80 lg:flex-shrink-0">
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-lg font-semibold text-gray-900 mb-4">Property Types</h3>
               <div className="space-y-3">
