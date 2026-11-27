@@ -4,7 +4,8 @@ import Home from "./pages/Home";
 import PropertiesPage from "./pages/PropertiesPage";
 import PropertyDetail from "./pages/PropertyDetail";
 import Agents from "./pages/Agents";        
-import AgentDetail from "./pages/AgentDetail"; 
+import AgentDetail from "./pages/AgentDetail";
+import SubmitProperty from "./pages/SubmitProperty";
 
 function App() {
   return (
@@ -13,8 +14,9 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/properties" element={<PropertiesPage />} />
         <Route path="/property/:id" element={<PropertyDetail />} />
-        <Route path="/agents" element={<Agents />} />   {/* lowercase route is better */}
+        <Route path="/agents" element={<Agents />} />
         <Route path="/agent/:id" element={<AgentDetail />} />
+        <Route path="/submit" element={<SubmitProperty />} />
       </Routes>
     </Router>
   );

@@ -151,7 +151,7 @@ const AgentDetail = () => {
           {/* Agent Details */}
           <div className="flex-1">
             {/* Agent Profile Card */}
-            <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-8">
+            <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-4 sm:p-6 mb-6 sm:mb-8">
               {/* Agent Info */}
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 mb-6 sm:mb-10">
                 {/* Agent Photo */}
@@ -159,15 +159,15 @@ const AgentDetail = () => {
                   <img
                     src={agent.image}
                     alt={agent.name}
-                    className="w-24 h-24 sm:w-20 sm:h-20 rounded-lg object-cover"
+                    className="w-20 h-20 sm:w-24 sm:h-24 rounded-lg object-cover"
                   />
                 </div>
 
                 {/* Agent Info */}
                 <div className="flex-1">
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="flex items-center space-x-2">
-                      <h3 className="text-xl font-semibold text-gray-900">{agent.name}</h3>
+                  <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-3 sm:mb-4 gap-2">
+                    <div className="flex items-center justify-center sm:justify-start space-x-2">
+                      <h3 className="text-lg sm:text-xl font-semibold text-gray-900">{agent.name}</h3>
                       {agent.verified && (
                         <div className="w-5 h-5 bg-blue-500 rounded-full flex items-center justify-center">
                           <svg
@@ -185,21 +185,21 @@ const AgentDetail = () => {
                       )}
                     </div>
 
-                    <div className="text-right">
-                      <div className="text-sm text-gray-600 mb-1">Listed Properties</div>
-                      <div className="text-2xl font-bold text-cyan-400">
+                    <div className="text-center sm:text-right">
+                      <div className="text-xs sm:text-sm text-gray-600 mb-1">Listed Properties</div>
+                      <div className="text-xl sm:text-2xl font-bold text-cyan-400">
                         {agent.listedProperties}
                       </div>
                     </div>
                   </div>
 
                   {/* Rating */}
-                  <div className="flex items-center space-x-1 mb-4">
+                  <div className="flex items-center justify-center sm:justify-start space-x-1 mb-3 sm:mb-4">
                     {renderStars(agent.rating)}
                   </div>
 
                   {/* Description */}
-                  <p className="text-gray-600 text-sm mb-4 leading-relaxed">
+                  <p className="text-gray-600 text-sm mb-3 sm:mb-4 leading-relaxed text-center sm:text-left">
                     {agent.description}
                   </p>
 
@@ -231,14 +231,14 @@ const AgentDetail = () => {
 
 
               {/* Progress & Stats */}
-              <div className="mb-10">
-                <h3 className="text-lg font-semibold text-gray-900 mb-6">
+              <div className="mb-6 sm:mb-10">
+                <h3 className="text-base sm:text-lg font-semibold text-gray-900 mb-4 sm:mb-6">
                   Progress & Stats
                 </h3>
-                <hr className="my-6 border-t border-gray-300" />
+                <hr className="my-4 sm:my-6 border-t border-gray-300" />
 
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
                   {/* Property Location */}
                   <div className="flex flex-col items-center">
                     <h4 className="text-sm font-medium mb-2">Property <span className="font-bold">Location</span></h4>
@@ -317,7 +317,7 @@ const AgentDetail = () => {
 
               {/* Contact Form */}
               <div>
-                <h3 className="text-lg font-semibold text-gray-900 mb-6">Contact</h3>
+                <h3 className="text-base sm:text-lg font-semibold text-gray-900 mb-4 sm:mb-6">Contact</h3>
 
                 <form className="space-y-4">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -367,12 +367,12 @@ const AgentDetail = () => {
 
 
             {/* My Listings */}
-            <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-6">
-              <h3 className="text-lg font-semibold text-gray-900 mb-6">My Listings</h3>
+            <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-4 sm:p-6">
+              <h3 className="text-base sm:text-lg font-semibold text-gray-900 mb-4 sm:mb-6">My Listings</h3>
 
-              <div className="space-y-6">
+              <div className="space-y-4 sm:space-y-6">
                 {properties.map((property) => (
-                  <div key={property.id} className="flex flex-col sm:flex-row gap-4 p-4 border border-gray-200 rounded-lg hover:shadow-md transition-shadow">
+                  <div key={property.id} className="flex flex-col sm:flex-row gap-4 p-3 sm:p-4 border border-gray-200 rounded-lg hover:shadow-md transition-shadow">
                     <div className="flex-shrink-0 mx-auto sm:mx-0">
                       <img
                         src={property.image}
